@@ -1,6 +1,6 @@
 Welcome to the “sh**AR**ed m**I**not**A**ur **D**atabase exploratio**N** **E**nvironment” application: (**ARIADNE**) wiki pages!
 
-Here you will find useful information on how to use the ARIADNE application, focusing on the element of the graphic user interface (GUI) and on the analysis and data display included.
+Here you will find useful information on how to use the ARIADNE application, focusing on the element of the graphical user interface (GUI) and on the analysis and data display included.
 
 ![MINOTAUR project logo](https://github.com/FrancescoVit/ARIADNE/blob/main/src/MINOTAUR_Logo_PNG.png)
 

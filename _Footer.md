@@ -1,0 +1,1 @@
+![project funding](https://github.com/FrancescoVit/ARIADNE/blob/main/src/footer.png)

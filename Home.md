@@ -2,6 +2,11 @@ Welcome to the “sh**AR**ed m**I**not**A**ur **D**atabase exploratio**N** **E**
 
 Here you will find useful information on how to use the ARIADNE application, focusing on the element of the graphical user interface (GUI) and on the analysis and data display included.
 
+[Here you can find the application](https://ariadne.sk8.inrae.fr/)
+
+[Here you can find the code](https://github.com/FrancescoVit/ARIADNE) (code section of this repository)
+
+
 ![MINOTAUR project logo](https://github.com/FrancescoVit/ARIADNE/blob/main/src/MINOTAUR_Logo_PNG.png)
 
 This application was developed as part of the MINOTAUR project (Modeling and mapping soil biodiversity patterns and functions across Europe) under the EJP Soil program. You can find useful information about the MINOTAUR project [here](https://ejpsoil.eu/soil-research/minotaur) and a list of the data and other output of the project in our ZENODO repository [here](https://zenodo.org/communities/minotaur/records?q=&l=list&p=1&s=10&sort=newest).

@@ -30,4 +30,4 @@ Data are reported in the form of a boxplot [1] and table [2], the latter reporti
 
 If a numerical explanatory variable is selected [1] also the kind of output displayed changes, like in the following image, and a scatterplot like visualization is reported [2]. In those cases, the user can optionally visualize a line on the plot for a specific threshold value, for scenario exploration. Moreover, the table reported in [3] will only have one level generically reporting the numerical value of variable distribution, and results of Pearson and Spearman correlation will be reported in [4] 
 
-![MINOTAUR project logo](https://github.com/FrancescoVit/ARIADNE/blob/main/src/GUI5.png)
+![MINOTAUR project logo](https://github.com/FrancescoVit/ARIADNE/blob/main/src/GUI6.png)

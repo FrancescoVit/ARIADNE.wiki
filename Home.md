@@ -2,7 +2,7 @@ Welcome to the “sh**AR**ed m**I**not**A**ur **D**atabase exploratio**N** **E**
 
 Here you will find useful information on how to use the ARIADNE application, focusing on the element of the graphical user interface (GUI) and on the analysis and data display included.
 
-[Here you can find the application](https://ariadne.sk8.inrae.fr/)
+[Here you can find the application](https://rg7u3g-francesco0vitali.shinyapps.io/ariadne/)
 
 [Here you can find the code](https://github.com/FrancescoVit/ARIADNE) (code section of this repository)
 

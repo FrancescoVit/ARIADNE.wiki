@@ -2,10 +2,10 @@ In this section, we will illustrate the graphical user interface (GUI) of ARIADN
 
 *Note: the screenshots below predate the sidebar's two-group layout and the Soil Monitoring Law section - they still accurately show the "Overview"/"Analysis" content itself, just not the current sidebar grouping around them.*
 
-**Screenshot needed:** the left-hand sidebar, expanded, showing (top to bottom) the "Home" item,
+<!-- Screenshot needed: the left-hand sidebar, expanded, showing (top to bottom) the "Home" item,
 then the "MINOTAUR DATABASE" header with its two items ("Overview", "Analysis"), then the
 "SOIL MONITORING LAW" header with its two items ("Overview", "Scenario testing") - to replace/
-supplement GUI1.png below, which only shows the sidebar as it was before this grouping existed.
+supplement GUI1.png below, which only shows the sidebar as it was before this grouping existed. -->
 
 ## The MINOTAUR database section
 
@@ -77,9 +77,9 @@ present as comparable figures). A final column shows whether MINOTAUR has an equ
 for each descriptor, with footnotes where the match is only partial (e.g. MINOTAUR records a
 single bulk density value that does not distinguish topsoil from subsoil).
 
-**Screenshot needed:** the Annex I descriptor table (Part A/B/C/D rows), ideally with the
+<!-- Screenshot needed: the Annex I descriptor table (Part A/B/C/D rows), ideally with the
 national-precedent pop-up open for one row - e.g. click the "x/27" link next to "Bulk density
-(subsoil)" - so both the table and the modal's country list are visible in the same image.
+(subsoil)" - so both the table and the modal's country list are visible in the same image. -->
 
 ### Scenario testing
 
@@ -96,8 +96,8 @@ them. The tab is organized top to bottom as:
    "+ Add scenario" button. A scenario only appears in the plot below once all six values are
    filled in.
 
-   **Screenshot needed:** the Part A table together with the Part B scenario builder, with at
-   least two scenarios filled in (so their different legend colours are visible).
+   <!-- Screenshot needed: the Part A table together with the Part B scenario builder, with at
+   least two scenarios filled in (so their different legend colours are visible). -->
 3. **Upload your own samples**: optional, session-only (never written to disk or shared). Either
    upload a CSV of samples (a template is downloadable from this box; any extra categorical column
    beyond the SML variables becomes available further down as a way to colour/group samples), or
@@ -109,21 +109,21 @@ them. The tab is organized top to bottom as:
    view of just the scenarios/thresholds with no sample data loaded. Uploading a new file always
    switches the source back to that file.
 
-   **Screenshot needed:** this box right after clicking "Use current MINOTAUR samples selection",
+   <!-- Screenshot needed: this box right after clicking "Use current MINOTAUR samples selection",
    so the status line underneath (e.g. "Using N MINOTAUR sampling point(s)...") is visible next to
-   the "Clear sample data" button.
+   the "Clear sample data" button. -->
 4. **Healthy soil space**: plots the scenarios' thresholds against each other and, if loaded,
    against the sample data - as a radar/spider chart (overlaid or side-by-side per scenario),
    a histogram, or a violin plot depending on sample count and user choice, with samples
    optionally coloured/grouped by a chosen metadata column.
 
-   **Screenshot needed:** the radar/spider plot with 2-3 scenarios and some sample points plotted
+   <!-- Screenshot needed: the radar/spider plot with 2-3 scenarios and some sample points plotted
    (coloured by a chosen metadata column, e.g. land use), with the plot-type selector and
-   colour/group-by dropdown visible above it.
+   colour/group-by dropdown visible above it. -->
 5. **Sample classification per scenario**: a table reporting, per scenario and per variable, how
    many samples meet (green), fail (red) or cannot be evaluated for (grey) each threshold. It has
    an "Aggregated" view (pooling all samples), a "Detailed" per-sample view, and - once a
    colour/group-by column is chosen - a per-category breakdown.
 
-   **Screenshots needed (two):** this table once in "Aggregated" view and once in "Detailed" view,
-   each showing the green/red/grey colour coding clearly.
+   <!-- Screenshots needed (two): this table once in "Aggregated" view and once in "Detailed" view,
+   each showing the green/red/grey colour coding clearly. -->

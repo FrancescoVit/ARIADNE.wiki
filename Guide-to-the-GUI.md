@@ -40,14 +40,13 @@ This section was added after version 4.0 and covers the EU Soil Monitoring Law (
 2025/2360), the first Union-wide legal framework for monitoring, assessing and managing soil
 health. It is independent from the MINOTAUR database section above: it does not require any
 filtering/selection to have been made in the "Overview" tab, although its "Scenario testing" tab
-can optionally reuse that selection (see below). No screenshots are available yet for this
-section - it is documented here in text only.
+can optionally reuse that selection (see below). 
 
 ### SML Overview
 
-A reference/informational tab, not an interactive one. It summarizes the Directive itself (scope,
-timeline, objectives) and reproduces its Annex I table of soil descriptors, grouped into the four
-parts defined by the Directive:
+This tab is meant as a reference, not an interactive tool.
+It summarizes the Directive itself (scope, timeline, objectives) and reproduces its Annex I table of soil 
+descriptors, grouped into the four parts defined by the Directive:
 
 - **Part A** - descriptors whose healthy-soil criteria are fixed directly by the Directive at EU
   level (e.g. electrical conductivity below 4 dS/m).
@@ -70,15 +69,13 @@ present as comparable figures). A final column shows whether MINOTAUR has an equ
 for each descriptor, with footnotes where the match is only partial (e.g. MINOTAUR records a
 single bulk density value that does not distinguish topsoil from subsoil).
 
-<!-- Screenshot needed: the Annex I descriptor table (Part A/B/C/D rows), ideally with the
-national-precedent pop-up open for one row - e.g. click the "x/27" link next to "Bulk density
-(subsoil)" - so both the table and the modal's country list are visible in the same image. -->
+![SML Overview tab: summary of the Directive and the Annex I descriptor table, Part A and Part B rows](images/GUI6.png)
 
 ### Scenario testing
 
-An interactive tool for defining and comparing "healthy soil" threshold scenarios against Part A/B
-of the Annex I table above, and for checking how real or hypothetical samples classify against
-them. The tab is organized top to bottom as:
+An interactive tool for defining and comparing "healthy soil" threshold scenarios for the Part A
+and Part B descriptors of Annex I, and for checking how real or hypothetical samples classify
+against them. The tab is organized top to bottom as:
 
 1. **Part A - fixed EU-level criteria**: a read-only table of the three Part A thresholds
    (electrical conductivity, SOC/clay ratio, bulk density), identical for every scenario since the
@@ -89,8 +86,8 @@ them. The tab is organized top to bottom as:
    "+ Add scenario" button. A scenario only appears in the plot below once all six values are
    filled in.
 
-   <!-- Screenshot needed: the Part A table together with the Part B scenario builder, with at
-   least two scenarios filled in (so their different legend colours are visible). -->
+![Part A fixed criteria and the Part B scenario builder, with two user-defined scenarios](images/GUI7.png)
+
 3. **Upload your own samples**: optional, session-only (never written to disk or shared). Either
    upload a CSV of samples (a template is downloadable from this box; any extra categorical column
    beyond the SML variables becomes available further down as a way to colour/group samples), or
@@ -102,21 +99,18 @@ them. The tab is organized top to bottom as:
    view of just the scenarios/thresholds with no sample data loaded. Uploading a new file always
    switches the source back to that file.
 
-   <!-- Screenshot needed: this box right after clicking "Use current MINOTAUR samples selection",
-   so the status line underneath (e.g. "Using N MINOTAUR sampling point(s)...") is visible next to
-   the "Clear sample data" button. -->
+![Optional sample upload box, with the button to use the current MINOTAUR selection instead](images/GUI8.png)
+
 4. **Healthy soil space**: plots the scenarios' thresholds against each other and, if loaded,
    against the sample data - as a radar/spider chart (overlaid or side-by-side per scenario),
    a histogram, or a violin plot depending on sample count and user choice, with samples
    optionally coloured/grouped by a chosen metadata column.
 
-   <!-- Screenshot needed: the radar/spider plot with 2-3 scenarios and some sample points plotted
-   (coloured by a chosen metadata column, e.g. land use), with the plot-type selector and
-   colour/group-by dropdown visible above it. -->
+![Side-by-side radar plots of the healthy soil space for the two scenarios, with uploaded sample data](images/GUI9.png)
+
 5. **Sample classification per scenario**: a table reporting, per scenario and per variable, how
    many samples meet (green), fail (red) or cannot be evaluated for (grey) each threshold. It has
    an "Aggregated" view (pooling all samples), a "Detailed" per-sample view, and - once a
    colour/group-by column is chosen - a per-category breakdown.
 
-   <!-- Screenshots needed (two): this table once in "Aggregated" view and once in "Detailed" view,
-   each showing the green/red/grey colour coding clearly. -->
+![Aggregated classification table: healthy, unhealthy and undetermined samples per variable in the two scenarios](images/GUI10.png)

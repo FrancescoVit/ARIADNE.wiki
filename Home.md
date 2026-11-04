@@ -1,6 +1,6 @@
-Welcome to the “sh**AR**ed m**I**not**A**ur **D**atabase exploratio**N** **E**nvironment” application: (**ARIADNE**) wiki pages!
+Welcome to the “sh**AR**ed m**I**not**A**ur **D**atabase exploratio**N** **E**nvironment” (**ARIADNE**) wiki pages!
 
-Here you will find useful information on how to use the ARIADNE application, focusing on the element of the graphical user interface (GUI) and on the analysis and data display included.
+Here you will find information on how to use the ARIADNE application, focusing on the elements of its graphical user interface (GUI) and on the analyses and data displays it includes.
 
 [Here you can find the application](https://rg7u3g-francesco0vitali.shinyapps.io/ariadne/)
 
@@ -13,7 +13,7 @@ This application was developed as part of the MINOTAUR project (Modeling and map
 
 ## Motivation for developing this app
 
-Soil host a great biodiversity, including microorganisms (e.g., bacteria), micro- (e.g., Nematoda), meso- (e.g., Collembola), and macrofauna (e.g., Oligochaeta). A great amount of soil biodiversity data have been collected by different European projects or initiatives, such as the [LUCAS](https://esdac.jrc.ec.europa.eu/projects/lucas), yet much work is still needed to comprehensively harmonize the collected data and metadata. To create methods for data collection and harmonization was among the objectives of the MINOTAUR project.
+Soil hosts a great biodiversity, including microorganisms (e.g., bacteria), micro- (e.g., Nematoda), meso- (e.g., Collembola) and macrofauna (e.g., Oligochaeta). A large amount of soil biodiversity data has been collected by different European projects and initiatives, such as [LUCAS](https://esdac.jrc.ec.europa.eu/projects/lucas), yet much work is still needed to fully harmonize the collected data and metadata. Developing methods for data collection and harmonization was among the objectives of the MINOTAUR project.
 
-The ARIADNE, in particular, was developer in the actions of WP2 of MINOTAUR, to effectively communicate collected scientific data about biodiversity in soils, by means of an easy to use web based dashboard, able to direct communcation with non scientific expert audience.  
+ARIADNE was developed within Work Package 2 (WP2) of MINOTAUR, to communicate the collected scientific data on soil biodiversity effectively through an easy-to-use web dashboard, including to non-expert audiences.
  

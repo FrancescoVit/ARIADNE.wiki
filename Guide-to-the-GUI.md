@@ -10,7 +10,7 @@ Generally, all sections of the ARIADNE application are organized with a black na
 
 ![Overview tab of the MINOTAUR database section, with numbered areas](images/GUI1.png)
 
-The **Overview** section has  has the aim of allowing for sample filtering on a set of parameter (i.e. land use, management, state, and biota group) [3] and of showing the resulting number of records, respect to total records for which biodiversity data are available [4], as well as a plotting area showing positioning on map of selected records and the count of selected records for each Member State [5]. In addition, sliders can be used to adjust latitude and longitude ranges of map visualization [6]. The filtering menu [3], and any other sections in ARIADNE enclosed in blue boxes can be collapsed and expanded. 
+The **Overview** section has the aim of allowing for sample filtering on a set of parameter (i.e. land use, management, state, and biota group) [3] and of showing the resulting number of records, respect to total records for which biodiversity data are available [4], as well as a plotting area showing positioning on map of selected records and the count of selected records for each Member State [5]. In addition, sliders can be used to adjust latitude and longitude ranges of map visualization [6]. The filtering menu [3], and any other sections in ARIADNE enclosed in blue boxes can be collapsed and expanded. 
 
 The following image displays the content of the filtering menu [3] when expanded. In this menu, further filtering could be implemented in the future application version. In ARIADNE v4.0 we implemented a drop-down filtering on land use, a drop-down filtering on management, a multiple checkbox filtering on biota group to be included or excluded, and a multiple selection box for the Member State to be included (here auto complete of state name is enabled). Information boxes [4] show the results of selected records respect to total records. In this example, we filtered for samples from Italy, France and Germany, for which data on macrofauna are available.  
 
@@ -20,11 +20,9 @@ The **Overview** section has the objective of generally allowing for filtering/s
 
 ### The Analysis section
 
-The **Analysis** section has the aim of displaying a selected set of statistical analysis and visualizations, for the subset of records that were selected in the **Overview** section. This section is organized in sub-section, or tabs, depending on the type of data analyzed. The first level of content organization is based on the type of data that is considered, as showed in the following image. The first level of organization divides the data by its typology [1]  
+The **Analysis** section has the aim of displaying a selected set of statistical analysis and visualizations, for the subset of records that were selected in the **Overview** section. In this section, various analysis or visualizations of biodiversity and ecological indices can be obtained for different levels of soil biota [2], each of wich in a differente, collapsable, section.  
 
 ![Analysis tab, with one collapsible box per biota group](images/GUI3.png)
-
-Within each data type, the second level of organization is based on the biota level considered for analysis [2]. For each measurement tabs, in fact, different collapsed blue boxes will be displayed, each of which reports data of a specific level of soil biota.
 
 Here an example of the analysis displayed fo mesofauna, but that is visually similar to each of the collapsed boxes. In this example, a single biodiversity index was collected: the QBS-ar index (for more information on this index see [here](https://doi.org/10.5281/zenodo.7041393)).
 

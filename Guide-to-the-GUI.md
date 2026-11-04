@@ -20,7 +20,7 @@ The **Overview** section has the objective of generally allowing for filtering/s
 
 ### The Analysis section
 
-The **Analysis** section has the aim of displaying a selected set of statistical analysis and visualizations, for the subset of records that were selected in the **Overview** section. In this section, various analysis or visualizations of biodiversity and ecological indices can be obtained for different levels of soil biota [2], each of wich in a differente, collapsable, section.  
+The **Analysis** section has the aim of displaying a selected set of statistical analysis and visualizations, for the subset of records that were selected in the **Overview** section. In this section, various analysis or visualizations of biodiversity and ecological indices can be obtained for different levels of soil biota [1], each of wich in a differente, collapsable, section.  
 
 ![Analysis tab, with one collapsible box per biota group](images/GUI3.png)
 
